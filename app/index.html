@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday &amp; Cyber Monday 2026 deals, checked by hand</title>
+<meta name="description" content="40 real Black Friday and Cyber Monday deals, each checked on 28 Nov 2026 with its store, sale price, usual price, discount and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <h1 class="brand">DealHound<span class="paw">.</span></h1>
+    <p class="tagline">Black Friday &amp; Cyber Monday 2026 — 40 real deals, every price checked by hand on 28 Nov 2026. No inflated "was" prices, no guesses.</p>
+    <div class="stats">
+      <span class="stat"><b>40</b> verified deals</span>
+      <span class="stat"><b>6</b> stores</span>
+      <span class="stat"><b>12</b> new lowest prices</span>
+      <span class="stat"><b>68%</b> biggest discount</span>
+      <span class="stat">Checked <b>28 Nov 2026</b></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section aria-label="Same product, compared across stores">
+    <h2>Same product, compared across stores</h2>
+    <p class="sub">Three products sold at more than one store — the cheapest price is marked.</p>
+    <div class="compare-list" id="compare-list"></div>
+  </section>
+
+  <section aria-label="Find a deal">
+    <div class="controls">
+      <label class="field grow">Search
+        <input type="search" id="q" placeholder="Try “airpods”, “lego”, “dyson”…">
+      </label>
+      <label class="field">Category
+        <select id="cat">
+          <option value="all">All categories</option>
+          <option>TVs</option>
+          <option>Audio</option>
+          <option>Gaming</option>
+          <option>Phones &amp; Computing</option>
+          <option>Smart Home</option>
+          <option>Home &amp; Kitchen</option>
+          <option>Toys &amp; LEGO</option>
+          <option>Streaming</option>
+        </select>
+      </label>
+      <label class="field">Store
+        <select id="store">
+          <option value="all">All stores</option>
+          <option>Amazon</option>
+          <option>Best Buy</option>
+          <option>Walmart</option>
+          <option>Target</option>
+          <option>Hulu</option>
+          <option>HBO Max</option>
+        </select>
+      </label>
+      <label class="field">Minimum discount
+        <select id="minoff">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label class="field">Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="savings">Biggest saving ($)</option>
+          <option value="price">Lowest price</option>
+          <option value="newlow">New lowest first</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="newlow"> New lows only</label>
+    </div>
+    <p id="count-line" aria-live="polite"></p>
+    <div class="deals" id="deals"></div>
+  </section>
+
+  <footer>
+    <h2>How the prices were checked</h2>
+    <p>Each deal was found and checked by the maker on 28 Nov 2026: the sale price and the usual price were read at the named store or in a deals source dated 27–28 Nov 2026 that names the store. The discount shown is computed from those two prices. The verdict on each deal is honest — NEW LOW means the lowest price the source reports, STRONG is a deep cut, GOOD is a solid cut, and MODEST is a small cut that is only worth it if you wanted the item anyway.</p>
+    <p>Sources used: The Shortcut, TradingView / Benzinga, The Verge, Mashable's Walmart roundup, Hunt4Freebies. Prices can change or sell out — the store link on each deal opens the product at its store, so check before you buy.</p>
+    <p>DealHound is an independent deal finder. Store names belong to their owners; nothing here copies another site's brand, text or images.</p>
+  </footer>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
